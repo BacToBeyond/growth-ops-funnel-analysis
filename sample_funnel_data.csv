@@ -1,0 +1,521 @@
+lead_id,created_at,country,lead_source,customer_segment,owner,lead_score,first_response_hours,contacted_at,consultation_booked_at,consultation_completed_at,follow_up_sent_at,enrolled_at,payment_completed_at,primary_objection,final_stage
+L10000,2026-01-16 11:00:00,UAE,Website,Parent-led,Khaoula,65,9.4,,,,,,,No response,lead_created
+L10001,2026-03-23 10:00:00,Qatar,Instagram,Parent-led,Nadia,57,90.1,,,,,,,Timing,lead_created
+L10002,2026-03-30 11:00:00,Morocco,Referral,Early career,Amina,72,7.1,,,,,,,No response,lead_created
+L10003,2026-01-18 11:00:00,Qatar,LinkedIn,Working professional,Youssef,65,39.4,,,,,,,Timing,lead_created
+L10004,2026-01-09 17:00:00,Egypt,LinkedIn,Student,Youssef,98,40.0,,,,,,,Timing,lead_created
+L10005,2026-03-13 17:00:00,Morocco,Webinar,Early career,Khaoula,70,13.2,,,,,,,No response,lead_created
+L10006,2026-01-12 13:00:00,Morocco,Website,Student,Nadia,57,7.2,,,,,,,No response,lead_created
+L10007,2026-03-13 11:00:00,UAE,Website,Early career,Khaoula,74,4.5,2026-03-13 15:36:32,2026-03-14 23:52:31,2026-03-18 12:45:36,,,,Need more information,consultation_completed
+L10008,2026-01-13 15:00:00,UAE,Paid Search,Student,Khaoula,31,28.7,,,,,,,No response,lead_created
+L10009,2026-02-17 19:00:00,Morocco,Webinar,Student,Khaoula,84,7.0,2026-02-18 05:43:25,,,,,,Price,contacted
+L10010,2026-03-21 15:00:00,Saudi Arabia,Website,Working professional,Youssef,43,29.4,,,,,,,No response,lead_created
+L10011,2026-01-27 17:00:00,UK,Instagram,Student,Khaoula,46,16.0,2026-01-28 12:56:17,,,,,,Trust/credibility,contacted
+L10012,2026-01-14 15:00:00,Morocco,Instagram,Early career,Youssef,58,14.1,,,,,,,Timing,lead_created
+L10013,2026-03-20 14:00:00,UAE,Webinar,Working professional,Khaoula,90,18.7,2026-03-21 09:28:16,2026-03-21 23:18:39,2026-03-24 12:37:13,2026-03-24 15:59:02,2026-03-26 14:12:25,2026-03-29 09:22:02,None,payment_completed
+L10014,2026-02-23 11:00:00,UAE,Instagram,Student,Nadia,48,14.6,,,,,,,No response,lead_created
+L10015,2026-03-12 08:00:00,Egypt,Referral,Student,Youssef,93,1.5,2026-03-12 10:01:50,2026-03-14 06:47:53,2026-03-14 20:07:42,2026-03-15 00:05:08,2026-03-18 15:49:35,2026-03-20 15:16:40,None,payment_completed
+L10016,2026-01-13 17:00:00,UAE,Instagram,Early career,Amina,63,12.1,2026-01-14 08:43:37,,,,,,Price,contacted
+L10017,2026-02-21 13:00:00,Morocco,Partner,Student,Nadia,47,9.1,,,,,,,No response,lead_created
+L10018,2026-03-03 16:00:00,Egypt,Instagram,Student,Nadia,74,36.5,2026-03-05 05:03:42,2026-03-06 11:55:35,,,,,Trust/credibility,consultation_booked
+L10019,2026-03-12 15:00:00,UAE,Paid Search,Early career,Nadia,41,21.4,,,,,,,No response,lead_created
+L10020,2026-02-27 19:00:00,Saudi Arabia,Website,Student,Amina,40,10.3,,,,,,,No response,lead_created
+L10021,2026-01-11 16:00:00,Egypt,Website,Student,Amina,51,16.2,2026-01-12 09:22:49,,,,,,No response,contacted
+L10022,2026-01-11 17:00:00,UAE,Paid Search,Student,Nadia,46,8.3,,,,,,,No response,lead_created
+L10023,2026-03-24 10:00:00,Morocco,Referral,Parent-led,Khaoula,81,5.7,2026-03-24 18:46:57,2026-03-25 16:34:34,,,,,No response,consultation_booked
+L10024,2026-02-05 11:00:00,Egypt,Referral,Parent-led,Amina,60,27.9,,,,,,,No response,lead_created
+L10025,2026-02-23 10:00:00,UAE,Paid Search,Early career,Khaoula,78,18.7,2026-02-24 07:28:26,,,,,,Need more information,contacted
+L10026,2026-02-10 09:00:00,Morocco,Paid Search,Student,Khaoula,61,40.5,,,,,,,Timing,lead_created
+L10027,2026-03-16 09:00:00,Qatar,Referral,Parent-led,Amina,60,14.1,2026-03-17 02:45:10,2026-03-20 02:17:59,2026-03-22 08:50:54,2026-03-22 21:04:48,,,Fit unclear,follow_up_sent
+L10028,2026-02-28 12:00:00,Saudi Arabia,Partner,Student,Nadia,56,2.7,2026-02-28 15:36:33,2026-03-02 11:00:44,2026-03-06 10:01:36,,,,Trust/credibility,consultation_completed
+L10029,2026-02-02 09:00:00,Morocco,Referral,Parent-led,Youssef,75,9.1,2026-02-02 21:46:43,,,,,,Need more information,contacted
+L10030,2026-01-11 11:00:00,UAE,Referral,Student,Amina,45,8.4,,,,,,,Timing,lead_created
+L10031,2026-01-11 13:00:00,Morocco,Referral,Working professional,Amina,35,2.0,2026-01-11 15:25:34,,,,,,No response,contacted
+L10032,2026-01-13 19:00:00,Morocco,Instagram,Parent-led,Youssef,39,2.0,,,,,,,No response,lead_created
+L10033,2026-02-14 12:00:00,Morocco,Instagram,Early career,Amina,67,3.1,2026-02-14 18:00:58,,,,,,Need more information,contacted
+L10034,2026-02-09 14:00:00,Morocco,Paid Search,Early career,Nadia,57,18.4,,,,,,,No response,lead_created
+L10035,2026-02-02 18:00:00,UK,Webinar,Early career,Youssef,69,21.0,2026-02-03 18:09:22,2026-02-05 03:21:02,2026-02-07 20:29:37,2026-02-08 09:45:34,,,Fit unclear,follow_up_sent
+L10036,2026-02-04 13:00:00,Qatar,Referral,Parent-led,Youssef,68,31.1,2026-02-05 22:45:20,,,,,,Need more information,contacted
+L10037,2026-03-29 14:00:00,UAE,Instagram,Early career,Khaoula,22,26.5,,,,,,,No response,lead_created
+L10038,2026-03-30 15:00:00,Saudi Arabia,Referral,Parent-led,Khaoula,66,23.9,2026-03-31 18:26:12,,,,,,Price,contacted
+L10039,2026-01-28 15:00:00,UAE,Referral,Student,Youssef,49,21.9,,,,,,,No response,lead_created
+L10040,2026-03-23 13:00:00,Morocco,Webinar,Early career,Youssef,82,1.7,2026-03-23 18:38:48,,,,,,Trust/credibility,contacted
+L10041,2026-01-15 12:00:00,Morocco,Webinar,Parent-led,Nadia,65,10.2,,,,,,,No response,lead_created
+L10042,2026-02-03 09:00:00,Saudi Arabia,Instagram,Early career,Youssef,55,39.5,2026-02-05 04:03:48,2026-02-06 17:58:21,2026-02-09 09:22:06,,,,Need more information,consultation_completed
+L10043,2026-02-08 17:00:00,Morocco,Instagram,Working professional,Khaoula,58,15.0,,,,,,,No response,lead_created
+L10044,2026-03-25 16:00:00,Morocco,Referral,Early career,Youssef,80,31.9,2026-03-27 00:07:45,,,,,,Trust/credibility,contacted
+L10045,2026-02-10 18:00:00,Saudi Arabia,Website,Student,Amina,67,13.1,,,,,,,No response,lead_created
+L10046,2026-03-17 08:00:00,Morocco,Instagram,Working professional,Amina,57,22.7,,,,,,,No response,lead_created
+L10047,2026-01-15 18:00:00,Egypt,Referral,Early career,Amina,65,9.0,2026-01-16 04:08:57,,,,,,No response,contacted
+L10048,2026-03-14 11:00:00,UAE,Webinar,Early career,Amina,47,14.5,,,,,,,No response,lead_created
+L10049,2026-04-02 13:00:00,Qatar,Instagram,Early career,Khaoula,62,5.8,2026-04-02 19:13:15,2026-04-05 10:28:52,,,,,No response,consultation_booked
+L10050,2026-03-12 09:00:00,Morocco,Instagram,Parent-led,Nadia,77,28.9,2026-03-13 15:55:33,,,,,,Timing,contacted
+L10051,2026-03-11 10:00:00,Morocco,Referral,Student,Nadia,94,13.3,,,,,,,Timing,lead_created
+L10052,2026-01-25 15:00:00,Saudi Arabia,Partner,Parent-led,Khaoula,60,27.0,,,,,,,No response,lead_created
+L10053,2026-03-30 16:00:00,Morocco,Instagram,Early career,Nadia,66,12.1,2026-03-31 05:54:29,,,,,,Need more information,contacted
+L10054,2026-02-01 17:00:00,Morocco,LinkedIn,Student,Nadia,60,17.4,,,,,,,No response,lead_created
+L10055,2026-03-15 10:00:00,UAE,Instagram,Student,Amina,66,26.1,,,,,,,No response,lead_created
+L10056,2026-03-23 16:00:00,UAE,Referral,Working professional,Youssef,60,12.6,2026-03-24 05:39:31,2026-03-26 14:22:36,2026-03-29 06:12:36,2026-03-29 12:08:28,,,Trust/credibility,follow_up_sent
+L10057,2026-03-03 15:00:00,Saudi Arabia,Website,Working professional,Nadia,58,38.6,,,,,,,No response,lead_created
+L10058,2026-01-16 13:00:00,Morocco,Website,Early career,Khaoula,93,19.6,2026-01-17 11:59:04,2026-01-18 13:45:58,2026-01-21 19:52:32,2026-01-21 21:33:49,2026-01-25 05:58:07,2026-01-27 21:00:06,None,payment_completed
+L10059,2026-01-07 15:00:00,Saudi Arabia,Paid Search,Student,Youssef,70,33.0,,,,,,,No response,lead_created
+L10060,2026-03-22 12:00:00,Egypt,Referral,Working professional,Youssef,93,13.3,2026-03-23 02:47:02,2026-03-23 23:27:14,2026-03-24 22:34:51,2026-03-25 09:10:54,2026-03-27 14:14:29,2026-03-29 21:40:05,None,payment_completed
+L10061,2026-03-06 17:00:00,Saudi Arabia,Partner,Student,Youssef,57,21.1,,,,,,,No response,lead_created
+L10062,2026-03-21 09:00:00,UAE,Paid Search,Student,Youssef,47,12.2,,,,,,,Timing,lead_created
+L10063,2026-01-19 12:00:00,UAE,Instagram,Early career,Nadia,56,5.3,,,,,,,No response,lead_created
+L10064,2026-02-09 08:00:00,Saudi Arabia,Webinar,Early career,Khaoula,77,5.7,2026-02-09 16:40:10,2026-02-11 01:30:47,2026-02-13 23:14:08,2026-02-14 16:15:19,2026-02-16 22:03:50,2026-02-17 09:40:12,None,payment_completed
+L10065,2026-01-29 19:00:00,UAE,Website,Student,Khaoula,60,4.4,2026-01-30 01:35:49,2026-01-30 15:08:49,2026-02-02 19:52:29,2026-02-03 10:55:02,,,Trust/credibility,follow_up_sent
+L10066,2026-01-27 09:00:00,Egypt,Instagram,Student,Nadia,76,30.5,2026-01-28 17:18:26,2026-01-29 13:22:55,2026-02-02 10:30:10,2026-02-03 01:54:50,2026-02-07 00:27:50,2026-02-08 17:22:13,None,payment_completed
+L10067,2026-03-12 19:00:00,Egypt,Paid Search,Student,Amina,49,5.7,,,,,,,Timing,lead_created
+L10068,2026-04-02 09:00:00,UK,Website,Student,Youssef,85,7.2,2026-04-02 16:22:15,2026-04-03 05:08:25,2026-04-05 21:45:26,2026-04-06 15:14:15,2026-04-08 06:06:52,2026-04-08 23:44:59,None,payment_completed
+L10069,2026-03-16 16:00:00,Morocco,Paid Search,Student,Nadia,73,26.4,2026-03-17 20:25:31,2026-03-20 16:37:35,,,,,Timing,consultation_booked
+L10070,2026-03-10 09:00:00,UK,Webinar,Student,Khaoula,54,2.3,2026-03-10 13:00:29,,,,,,Price,contacted
+L10071,2026-01-19 15:00:00,UAE,Webinar,Student,Amina,81,17.9,2026-01-20 12:18:39,2026-01-21 16:10:26,2026-01-25 08:25:39,2026-01-25 20:19:51,,,Need more information,follow_up_sent
+L10072,2026-03-06 19:00:00,UAE,Instagram,Student,Khaoula,56,5.3,2026-03-07 03:13:03,,,,,,Trust/credibility,contacted
+L10073,2026-03-20 11:00:00,Morocco,Instagram,Student,Khaoula,76,14.3,,,,,,,No response,lead_created
+L10074,2026-02-01 14:00:00,Qatar,Website,Parent-led,Amina,49,45.7,,,,,,,No response,lead_created
+L10075,2026-02-21 12:00:00,Morocco,LinkedIn,Early career,Khaoula,69,6.5,2026-02-21 20:23:21,2026-02-24 04:12:48,2026-02-27 09:14:13,2026-02-28 01:43:20,,,Need more information,follow_up_sent
+L10076,2026-02-16 09:00:00,UAE,Referral,Student,Nadia,86,3.7,2026-02-16 14:43:26,,,,,,Need more information,contacted
+L10077,2026-02-18 14:00:00,Morocco,Referral,Early career,Khaoula,30,18.3,,,,,,,No response,lead_created
+L10078,2026-03-14 10:00:00,Morocco,Referral,Parent-led,Nadia,41,5.3,2026-03-14 16:35:34,2026-03-17 12:58:57,2026-03-18 01:53:54,2026-03-18 20:22:23,,,Need more information,follow_up_sent
+L10079,2026-02-24 13:00:00,UAE,Webinar,Student,Nadia,74,1.7,2026-02-24 17:40:08,2026-02-26 05:52:40,2026-03-01 14:25:49,2026-03-01 19:38:39,2026-03-02 22:22:22,2026-03-05 13:50:29,None,payment_completed
+L10080,2026-03-16 14:00:00,UAE,Partner,Student,Khaoula,67,16.0,,,,,,,No response,lead_created
+L10081,2026-01-18 13:00:00,Morocco,Instagram,Early career,Khaoula,73,10.5,,,,,,,Timing,lead_created
+L10082,2026-02-27 14:00:00,Morocco,Webinar,Parent-led,Youssef,69,33.5,,,,,,,No response,lead_created
+L10083,2026-02-10 17:00:00,Qatar,Webinar,Working professional,Youssef,43,29.4,,,,,,,No response,lead_created
+L10084,2026-01-31 13:00:00,Qatar,Partner,Parent-led,Khaoula,69,8.3,,,,,,,No response,lead_created
+L10085,2026-01-10 08:00:00,Morocco,Referral,Early career,Youssef,62,12.0,,,,,,,Timing,lead_created
+L10086,2026-02-24 10:00:00,Morocco,Referral,Student,Youssef,74,9.1,,,,,,,No response,lead_created
+L10087,2026-02-13 08:00:00,Qatar,Webinar,Student,Amina,63,5.3,,,,,,,Timing,lead_created
+L10088,2026-02-20 15:00:00,UK,Instagram,Student,Youssef,65,7.5,,,,,,,No response,lead_created
+L10089,2026-02-03 13:00:00,Saudi Arabia,Instagram,Parent-led,Nadia,31,3.1,2026-02-03 18:29:50,,,,,,No response,contacted
+L10090,2026-02-07 12:00:00,UK,Partner,Early career,Amina,49,5.8,,,,,,,No response,lead_created
+L10091,2026-02-26 09:00:00,Egypt,Website,Student,Youssef,28,10.8,,,,,,,Timing,lead_created
+L10092,2026-03-23 09:00:00,UAE,Referral,Student,Nadia,98,13.8,,,,,,,No response,lead_created
+L10093,2026-03-18 17:00:00,UK,Webinar,Student,Youssef,56,28.0,,,,,,,No response,lead_created
+L10094,2026-03-07 11:00:00,UAE,Partner,Parent-led,Khaoula,50,5.9,,,,,,,Timing,lead_created
+L10095,2026-02-25 14:00:00,Morocco,Paid Search,Student,Nadia,39,38.0,,,,,,,No response,lead_created
+L10096,2026-03-30 13:00:00,Qatar,Referral,Student,Youssef,67,6.8,,,,,,,No response,lead_created
+L10097,2026-01-11 10:00:00,Saudi Arabia,Partner,Early career,Nadia,59,44.9,2026-01-13 08:04:36,2026-01-15 06:48:48,2026-01-18 13:22:36,,,,Fit unclear,consultation_completed
+L10098,2026-03-13 08:00:00,UAE,Referral,Student,Nadia,87,2.3,2026-03-13 10:22:05,2026-03-14 09:16:57,2026-03-16 23:17:32,2026-03-17 03:30:23,,,Price,follow_up_sent
+L10099,2026-02-23 14:00:00,Saudi Arabia,Website,Parent-led,Youssef,60,14.0,2026-02-24 05:09:42,2026-02-25 10:54:49,2026-02-28 13:23:55,,,,Fit unclear,consultation_completed
+L10100,2026-02-07 16:00:00,UAE,Website,Early career,Amina,66,11.2,,,,,,,No response,lead_created
+L10101,2026-03-10 14:00:00,Morocco,LinkedIn,Early career,Khaoula,55,8.3,,,,,,,Timing,lead_created
+L10102,2026-01-15 11:00:00,UK,Website,Working professional,Amina,54,4.6,,,,,,,Timing,lead_created
+L10103,2026-01-08 13:00:00,Morocco,Referral,Parent-led,Youssef,91,9.8,2026-01-09 00:50:06,,,,,,Trust/credibility,contacted
+L10104,2026-03-13 19:00:00,Saudi Arabia,Website,Student,Nadia,63,5.8,,,,,,,No response,lead_created
+L10105,2026-03-17 11:00:00,Qatar,Instagram,Student,Khaoula,64,26.1,,,,,,,No response,lead_created
+L10106,2026-02-17 08:00:00,UK,Partner,Early career,Youssef,34,37.5,2026-02-19 00:17:45,,,,,,No response,contacted
+L10107,2026-02-05 08:00:00,Qatar,Referral,Student,Amina,86,7.2,2026-02-05 17:26:01,2026-02-08 01:47:05,2026-02-11 04:52:19,2026-02-11 18:52:46,2026-02-15 02:12:48,2026-02-16 08:35:14,None,payment_completed
+L10108,2026-03-10 10:00:00,UAE,Instagram,Parent-led,Nadia,58,17.9,,,,,,,No response,lead_created
+L10109,2026-04-01 11:00:00,Morocco,Website,Parent-led,Khaoula,78,16.0,2026-04-02 03:41:05,,,,,,Need more information,contacted
+L10110,2026-02-05 15:00:00,Morocco,Referral,Student,Youssef,33,10.9,,,,,,,No response,lead_created
+L10111,2026-02-17 16:00:00,UAE,Website,Working professional,Khaoula,56,3.3,2026-02-17 22:17:48,2026-02-20 16:52:18,,,,,Timing,consultation_booked
+L10112,2026-02-04 11:00:00,Morocco,Website,Early career,Youssef,58,44.0,2026-02-06 09:28:25,2026-02-06 23:02:02,2026-02-09 21:33:37,2026-02-10 00:04:47,,,Price,follow_up_sent
+L10113,2026-02-06 17:00:00,Saudi Arabia,Website,Student,Khaoula,65,14.1,2026-02-07 10:38:25,2026-02-08 00:49:49,2026-02-11 03:20:22,2026-02-12 01:15:05,,,Trust/credibility,follow_up_sent
+L10114,2026-01-27 14:00:00,UK,Paid Search,Early career,Amina,44,16.6,,,,,,,No response,lead_created
+L10115,2026-01-19 11:00:00,Egypt,Instagram,Parent-led,Nadia,57,29.5,,,,,,,No response,lead_created
+L10116,2026-03-05 12:00:00,UAE,Referral,Parent-led,Khaoula,83,6.7,,,,,,,No response,lead_created
+L10117,2026-01-16 15:00:00,UAE,Instagram,Working professional,Youssef,52,32.3,2026-01-18 01:16:26,2026-01-20 16:11:28,2026-01-22 19:35:39,2026-01-23 11:42:44,2026-01-26 20:46:00,2026-01-29 02:41:29,None,payment_completed
+L10118,2026-01-08 10:00:00,Saudi Arabia,Instagram,Working professional,Khaoula,47,27.7,2026-01-09 15:43:46,2026-01-11 13:45:06,2026-01-13 22:24:58,2026-01-14 14:05:55,2026-01-16 20:33:59,,No response,enrolled
+L10119,2026-03-09 12:00:00,UAE,Referral,Early career,Nadia,71,6.9,2026-03-09 19:01:42,2026-03-12 04:48:34,2026-03-14 21:50:48,2026-03-15 05:57:23,2026-03-16 20:48:56,2026-03-17 09:20:05,None,payment_completed
+L10120,2026-01-17 16:00:00,UAE,Website,Early career,Youssef,54,19.3,2026-01-18 13:31:49,,,,,,Trust/credibility,contacted
+L10121,2026-02-14 14:00:00,Saudi Arabia,Referral,Student,Amina,78,23.6,2026-02-15 17:23:18,2026-02-17 13:29:34,,,,,Need more information,consultation_booked
+L10122,2026-02-23 16:00:00,UAE,Referral,Early career,Nadia,63,3.9,,,,,,,No response,lead_created
+L10123,2026-01-22 11:00:00,Qatar,Paid Search,Student,Youssef,25,13.0,,,,,,,Timing,lead_created
+L10124,2026-02-13 12:00:00,UK,Partner,Student,Nadia,91,9.3,2026-02-13 22:47:39,2026-02-15 03:43:41,2026-02-16 15:25:57,2026-02-16 20:33:11,2026-02-20 18:54:10,2026-02-21 02:46:38,None,payment_completed
+L10125,2026-03-15 15:00:00,UAE,Instagram,Parent-led,Amina,25,22.5,,,,,,,No response,lead_created
+L10126,2026-01-14 18:00:00,Morocco,Instagram,Student,Amina,57,21.2,,,,,,,No response,lead_created
+L10127,2026-01-21 09:00:00,Qatar,Partner,Student,Amina,48,9.5,2026-01-21 18:59:29,,,,,,No response,contacted
+L10128,2026-01-13 16:00:00,Egypt,Website,Parent-led,Nadia,53,13.9,2026-01-14 07:00:21,2026-01-15 01:15:14,,,,,Need more information,consultation_booked
+L10129,2026-03-14 16:00:00,UAE,Instagram,Early career,Amina,41,6.4,,,,,,,No response,lead_created
+L10130,2026-01-30 09:00:00,UAE,Webinar,Early career,Youssef,67,25.7,2026-01-31 11:48:11,,,,,,Need more information,contacted
+L10131,2026-01-14 18:00:00,UK,Paid Search,Parent-led,Nadia,38,27.6,,,,,,,Timing,lead_created
+L10132,2026-02-02 19:00:00,Egypt,Referral,Student,Youssef,56,8.4,2026-02-03 04:41:44,2026-02-04 01:38:21,2026-02-07 18:47:38,2026-02-08 02:49:11,2026-02-11 03:51:32,2026-02-13 06:05:12,None,payment_completed
+L10133,2026-03-10 17:00:00,UAE,LinkedIn,Student,Youssef,72,20.0,,,,,,,No response,lead_created
+L10134,2026-03-01 09:00:00,Morocco,Website,Early career,Youssef,81,40.7,,,,,,,No response,lead_created
+L10135,2026-02-11 19:00:00,Saudi Arabia,Instagram,Student,Khaoula,65,11.6,2026-02-12 07:42:57,,,,,,Timing,contacted
+L10136,2026-03-29 08:00:00,UK,Partner,Parent-led,Youssef,65,27.0,,,,,,,No response,lead_created
+L10137,2026-01-06 11:00:00,UAE,Referral,Working professional,Youssef,52,8.9,2026-01-06 23:19:57,2026-01-07 16:58:23,2026-01-11 05:49:06,2026-01-11 23:40:22,,,Need more information,follow_up_sent
+L10138,2026-01-10 08:00:00,Saudi Arabia,Instagram,Parent-led,Khaoula,52,18.2,2026-01-11 03:52:33,,,,,,Timing,contacted
+L10139,2026-02-18 12:00:00,UK,Website,Working professional,Amina,62,3.9,2026-02-18 16:41:45,2026-02-18 21:36:21,2026-02-20 17:06:56,2026-02-21 14:07:01,,,Price,follow_up_sent
+L10140,2026-03-28 18:00:00,Morocco,Instagram,Student,Nadia,49,36.0,,,,,,,No response,lead_created
+L10141,2026-02-12 15:00:00,UAE,Paid Search,Early career,Nadia,68,4.6,2026-02-12 21:17:27,,,,,,Timing,contacted
+L10142,2026-02-02 11:00:00,UAE,Website,Working professional,Youssef,54,45.8,,,,,,,No response,lead_created
+L10143,2026-01-15 10:00:00,UAE,Referral,Parent-led,Nadia,77,4.4,,,,,,,Timing,lead_created
+L10144,2026-03-09 19:00:00,UK,Referral,Early career,Khaoula,66,13.1,2026-03-10 08:19:07,2026-03-12 11:18:39,2026-03-14 02:59:09,2026-03-14 14:26:45,2026-03-18 13:40:30,2026-03-19 22:37:12,None,payment_completed
+L10145,2026-03-28 08:00:00,UAE,Referral,Early career,Youssef,66,25.3,2026-03-29 12:21:10,2026-03-30 17:13:53,2026-04-02 12:13:42,2026-04-02 21:50:15,2026-04-06 04:06:44,,Timing,enrolled
+L10146,2026-03-22 14:00:00,UAE,Website,Student,Youssef,66,13.7,,,,,,,No response,lead_created
+L10147,2026-01-25 16:00:00,Morocco,Instagram,Student,Amina,65,13.5,,,,,,,No response,lead_created
+L10148,2026-01-25 14:00:00,UAE,Webinar,Student,Khaoula,76,7.5,2026-01-26 00:37:17,2026-01-27 21:47:07,2026-01-29 20:00:53,2026-01-30 16:08:06,,,Price,follow_up_sent
+L10149,2026-01-28 10:00:00,UAE,Partner,Working professional,Khaoula,45,8.5,,,,,,,Timing,lead_created
+L10150,2026-01-11 13:00:00,UAE,Paid Search,Student,Youssef,45,6.1,,,,,,,No response,lead_created
+L10151,2026-02-05 09:00:00,Morocco,Referral,Working professional,Youssef,68,2.7,2026-02-05 12:46:25,,,,,,Need more information,contacted
+L10152,2026-02-11 18:00:00,Saudi Arabia,Instagram,Student,Nadia,29,34.9,,,,,,,No response,lead_created
+L10153,2026-02-17 19:00:00,Morocco,Instagram,Parent-led,Khaoula,69,36.6,2026-02-19 09:10:00,,,,,,No response,contacted
+L10154,2026-03-20 08:00:00,UAE,Instagram,Early career,Khaoula,61,10.1,2026-03-20 19:15:48,,,,,,Fit unclear,contacted
+L10155,2026-02-26 10:00:00,Morocco,Instagram,Student,Khaoula,59,13.5,,,,,,,No response,lead_created
+L10156,2026-01-19 19:00:00,Saudi Arabia,Webinar,Parent-led,Nadia,53,36.9,2026-01-21 08:29:39,2026-01-23 20:13:41,,,,,Trust/credibility,consultation_booked
+L10157,2026-04-02 16:00:00,Egypt,Partner,Parent-led,Nadia,76,10.3,2026-04-03 03:45:11,,,,,,Price,contacted
+L10158,2026-04-01 10:00:00,Egypt,Instagram,Parent-led,Amina,48,9.2,,,,,,,No response,lead_created
+L10159,2026-03-20 19:00:00,UAE,Instagram,Parent-led,Youssef,83,43.0,,,,,,,No response,lead_created
+L10160,2026-01-22 10:00:00,UAE,Instagram,Parent-led,Nadia,59,34.2,,,,,,,No response,lead_created
+L10161,2026-01-08 15:00:00,UK,Referral,Parent-led,Youssef,47,46.5,2026-01-10 16:14:36,,,,,,Need more information,contacted
+L10162,2026-03-09 08:00:00,Egypt,Website,Early career,Amina,71,15.3,2026-03-10 00:45:45,2026-03-11 03:53:32,2026-03-11 21:14:54,2026-03-12 17:18:55,,,Fit unclear,follow_up_sent
+L10163,2026-01-27 11:00:00,Morocco,Instagram,Working professional,Youssef,42,29.8,,,,,,,Timing,lead_created
+L10164,2026-03-10 08:00:00,Qatar,Paid Search,Early career,Nadia,45,13.5,,,,,,,No response,lead_created
+L10165,2026-01-17 10:00:00,UK,Partner,Student,Amina,65,6.5,2026-01-17 19:19:52,2026-01-18 21:05:30,2026-01-22 14:48:09,2026-01-22 17:26:30,,,Trust/credibility,follow_up_sent
+L10166,2026-01-06 15:00:00,Saudi Arabia,Instagram,Working professional,Khaoula,49,23.0,2026-01-07 17:05:49,,,,,,No response,contacted
+L10167,2026-01-15 19:00:00,UK,Instagram,Student,Nadia,63,32.3,2026-01-17 04:25:16,,,,,,Need more information,contacted
+L10168,2026-03-25 14:00:00,UAE,Partner,Early career,Amina,78,8.2,,,,,,,No response,lead_created
+L10169,2026-02-09 18:00:00,UAE,Webinar,Parent-led,Amina,72,14.8,2026-02-10 10:01:05,2026-02-12 03:06:58,2026-02-13 07:35:40,2026-02-13 16:00:54,,,Price,follow_up_sent
+L10170,2026-03-31 10:00:00,UAE,Referral,Parent-led,Amina,59,10.1,,,,,,,No response,lead_created
+L10171,2026-01-07 09:00:00,UAE,Website,Student,Youssef,41,18.1,,,,,,,Timing,lead_created
+L10172,2026-02-21 08:00:00,Egypt,Instagram,Student,Khaoula,46,18.1,,,,,,,No response,lead_created
+L10173,2026-03-15 10:00:00,UAE,Partner,Early career,Youssef,71,2.3,2026-03-15 14:58:37,,,,,,Timing,contacted
+L10174,2026-02-09 19:00:00,Saudi Arabia,Partner,Early career,Khaoula,79,16.3,2026-02-10 15:01:05,2026-02-13 13:17:25,2026-02-15 01:41:46,,,,Fit unclear,consultation_completed
+L10175,2026-03-12 18:00:00,UAE,Paid Search,Parent-led,Amina,79,45.1,,,,,,,No response,lead_created
+L10176,2026-03-26 19:00:00,Morocco,Website,Student,Amina,41,39.5,,,,,,,No response,lead_created
+L10177,2026-01-20 12:00:00,Morocco,Paid Search,Parent-led,Youssef,52,29.0,2026-01-21 20:16:17,2026-01-23 23:29:36,2026-01-26 15:07:16,,,,Price,consultation_completed
+L10178,2026-01-30 15:00:00,UAE,Instagram,Parent-led,Amina,49,12.2,,,,,,,No response,lead_created
+L10179,2026-03-30 08:00:00,Morocco,Instagram,Parent-led,Amina,46,33.3,,,,,,,No response,lead_created
+L10180,2026-02-28 16:00:00,Morocco,Referral,Parent-led,Nadia,73,28.8,2026-03-01 22:38:53,2026-03-03 23:16:12,2026-03-06 23:17:55,2026-03-07 02:27:25,,,Fit unclear,follow_up_sent
+L10181,2026-01-08 18:00:00,UAE,Paid Search,Parent-led,Youssef,47,12.9,,,,,,,No response,lead_created
+L10182,2026-02-08 11:00:00,Qatar,Referral,Early career,Nadia,69,18.2,,,,,,,No response,lead_created
+L10183,2026-01-11 14:00:00,UAE,Webinar,Parent-led,Amina,54,9.8,2026-01-12 01:50:49,2026-01-13 00:58:35,2026-01-17 00:21:29,2026-01-17 02:35:35,,,Need more information,follow_up_sent
+L10184,2026-02-04 11:00:00,UAE,Webinar,Student,Youssef,77,8.1,2026-02-04 21:26:29,,,,,,Need more information,contacted
+L10185,2026-01-20 13:00:00,Morocco,Partner,Parent-led,Khaoula,79,17.4,2026-01-21 09:43:32,2026-01-23 10:06:26,,,,,Price,consultation_booked
+L10186,2026-04-03 09:00:00,Morocco,Instagram,Parent-led,Nadia,79,3.0,,,,,,,No response,lead_created
+L10187,2026-02-11 17:00:00,UAE,Referral,Parent-led,Amina,62,15.3,,,,,,,No response,lead_created
+L10188,2026-02-23 19:00:00,Egypt,Instagram,Student,Youssef,42,16.4,,,,,,,No response,lead_created
+L10189,2026-02-22 12:00:00,UK,Referral,Student,Amina,72,5.0,,,,,,,No response,lead_created
+L10190,2026-03-07 19:00:00,UAE,Instagram,Working professional,Amina,37,22.8,,,,,,,No response,lead_created
+L10191,2026-03-22 14:00:00,Morocco,Website,Parent-led,Nadia,73,12.9,2026-03-23 06:31:36,2026-03-23 20:47:55,2026-03-26 01:41:16,2026-03-27 01:16:37,2026-03-29 11:09:23,,Price,enrolled
+L10192,2026-03-26 11:00:00,UAE,Referral,Student,Amina,63,12.1,2026-03-27 02:49:48,,,,,,Need more information,contacted
+L10193,2026-03-01 11:00:00,Morocco,LinkedIn,Early career,Amina,65,57.6,,,,,,,No response,lead_created
+L10194,2026-03-02 10:00:00,UAE,Webinar,Parent-led,Amina,43,4.8,,,,,,,No response,lead_created
+L10195,2026-02-01 15:00:00,Morocco,Instagram,Parent-led,Amina,47,13.7,,,,,,,No response,lead_created
+L10196,2026-03-30 18:00:00,Egypt,Partner,Early career,Youssef,69,38.2,,,,,,,No response,lead_created
+L10197,2026-01-16 12:00:00,Morocco,Referral,Student,Amina,98,6.9,2026-01-16 22:02:55,,,,,,Need more information,contacted
+L10198,2026-02-25 18:00:00,Saudi Arabia,Instagram,Student,Youssef,47,11.0,,,,,,,No response,lead_created
+L10199,2026-01-12 11:00:00,Saudi Arabia,Paid Search,Student,Youssef,62,14.5,2026-01-13 03:22:03,2026-01-13 21:18:36,2026-01-15 15:42:48,2026-01-16 13:08:28,2026-01-20 11:35:05,2026-01-22 17:25:09,None,payment_completed
+L10200,2026-03-08 12:00:00,Qatar,Instagram,Student,Amina,25,25.9,,,,,,,No response,lead_created
+L10201,2026-03-20 09:00:00,UAE,Website,Student,Amina,43,5.1,,,,,,,No response,lead_created
+L10202,2026-02-19 18:00:00,Qatar,Referral,Parent-led,Amina,58,5.5,,,,,,,No response,lead_created
+L10203,2026-01-12 18:00:00,Egypt,Webinar,Parent-led,Khaoula,57,17.3,2026-01-13 13:57:20,2026-01-13 19:47:22,2026-01-15 20:01:39,2026-01-16 06:25:40,,,Price,follow_up_sent
+L10204,2026-03-22 10:00:00,Saudi Arabia,Website,Early career,Youssef,66,9.2,,,,,,,No response,lead_created
+L10205,2026-02-14 11:00:00,UAE,Instagram,Working professional,Youssef,61,49.9,,,,,,,Timing,lead_created
+L10206,2026-03-30 12:00:00,Saudi Arabia,Instagram,Student,Khaoula,33,26.4,,,,,,,No response,lead_created
+L10207,2026-01-25 16:00:00,Saudi Arabia,Webinar,Student,Khaoula,79,14.2,2026-01-26 10:06:55,2026-01-26 22:45:18,2026-01-28 04:25:04,,,,Trust/credibility,consultation_completed
+L10208,2026-02-01 18:00:00,Saudi Arabia,Website,Early career,Nadia,42,10.2,,,,,,,No response,lead_created
+L10209,2026-01-25 09:00:00,UAE,Referral,Early career,Khaoula,98,19.7,,,,,,,Timing,lead_created
+L10210,2026-03-07 19:00:00,Egypt,Instagram,Student,Nadia,64,22.1,2026-03-08 17:33:29,2026-03-09 21:37:20,2026-03-12 15:29:28,2026-03-12 22:59:15,,,Fit unclear,follow_up_sent
+L10211,2026-03-19 16:00:00,Egypt,LinkedIn,Working professional,Amina,61,4.6,,,,,,,No response,lead_created
+L10212,2026-03-27 13:00:00,Morocco,Instagram,Early career,Nadia,53,6.0,,,,,,,No response,lead_created
+L10213,2026-02-11 14:00:00,Saudi Arabia,Partner,Early career,Youssef,65,3.0,,,,,,,No response,lead_created
+L10214,2026-02-19 10:00:00,UAE,Instagram,Student,Khaoula,59,4.7,2026-02-19 16:01:12,2026-02-21 05:10:35,2026-02-22 10:53:33,2026-02-23 08:33:11,,,Price,follow_up_sent
+L10215,2026-02-02 11:00:00,Egypt,Webinar,Early career,Amina,56,14.1,2026-02-03 01:48:46,,,,,,Fit unclear,contacted
+L10216,2026-01-30 10:00:00,UK,Webinar,Student,Nadia,82,19.0,2026-01-31 05:41:37,2026-02-02 16:25:13,2026-02-04 08:47:30,2026-02-04 19:12:38,,,Fit unclear,follow_up_sent
+L10217,2026-03-28 08:00:00,Saudi Arabia,Website,Student,Amina,67,7.5,2026-03-28 16:17:13,2026-03-29 08:26:13,2026-04-01 11:24:35,,,,Fit unclear,consultation_completed
+L10218,2026-03-19 08:00:00,Qatar,Website,Early career,Youssef,71,30.5,2026-03-20 15:08:43,,,,,,Need more information,contacted
+L10219,2026-03-03 16:00:00,UAE,Partner,Early career,Youssef,65,28.5,2026-03-04 22:55:17,2026-03-06 04:29:44,,,,,Price,consultation_booked
+L10220,2026-01-29 09:00:00,UAE,Website,Early career,Amina,70,8.4,2026-01-29 21:06:41,2026-02-01 18:10:36,2026-02-04 07:32:19,2026-02-05 05:46:32,2026-02-07 16:04:48,2026-02-09 02:30:16,None,payment_completed
+L10221,2026-03-14 11:00:00,UAE,Partner,Student,Khaoula,56,15.5,,,,,,,Timing,lead_created
+L10222,2026-02-19 17:00:00,Saudi Arabia,Paid Search,Student,Khaoula,98,19.2,,,,,,,No response,lead_created
+L10223,2026-03-08 15:00:00,UAE,Instagram,Working professional,Amina,39,17.8,2026-03-09 09:47:14,2026-03-10 14:42:42,2026-03-12 15:00:18,2026-03-13 02:13:50,,,Price,follow_up_sent
+L10224,2026-02-24 14:00:00,UK,Partner,Working professional,Nadia,53,22.9,,,,,,,No response,lead_created
+L10225,2026-01-22 19:00:00,Morocco,Webinar,Parent-led,Khaoula,80,20.5,,,,,,,No response,lead_created
+L10226,2026-01-06 13:00:00,Morocco,Instagram,Student,Nadia,78,36.9,2026-01-08 03:42:35,2026-01-09 16:48:54,,,,,Timing,consultation_booked
+L10227,2026-03-31 09:00:00,UAE,Referral,Student,Youssef,64,27.8,,,,,,,Timing,lead_created
+L10228,2026-01-20 08:00:00,Saudi Arabia,Partner,Student,Nadia,42,21.6,2026-01-21 06:00:57,,,,,,Fit unclear,contacted
+L10229,2026-02-07 14:00:00,UK,Website,Parent-led,Youssef,34,15.9,,,,,,,No response,lead_created
+L10230,2026-03-18 10:00:00,Saudi Arabia,Referral,Student,Nadia,61,13.4,,,,,,,No response,lead_created
+L10231,2026-03-27 16:00:00,UAE,Website,Student,Nadia,50,6.7,2026-03-27 23:40:29,,,,,,Trust/credibility,contacted
+L10232,2026-03-21 12:00:00,Qatar,Referral,Student,Youssef,74,32.3,,,,,,,No response,lead_created
+L10233,2026-03-08 11:00:00,UAE,Instagram,Parent-led,Nadia,69,19.3,2026-03-09 07:33:08,2026-03-11 11:14:21,2026-03-14 21:03:47,2026-03-15 10:48:49,2026-03-16 23:29:17,,Trust/credibility,enrolled
+L10234,2026-01-30 08:00:00,UK,Website,Early career,Youssef,77,0.7,2026-01-30 11:10:24,2026-01-30 15:23:28,2026-02-02 09:45:23,2026-02-02 19:58:43,,,Need more information,follow_up_sent
+L10235,2026-01-30 15:00:00,Saudi Arabia,Website,Parent-led,Nadia,47,6.1,,,,,,,Timing,lead_created
+L10236,2026-02-08 14:00:00,UAE,Referral,Student,Youssef,85,46.6,,,,,,,Timing,lead_created
+L10237,2026-02-22 10:00:00,Morocco,Referral,Student,Nadia,91,23.7,2026-02-23 11:56:09,2026-02-24 10:48:13,2026-02-25 02:05:03,2026-02-25 08:48:29,2026-02-25 16:28:47,,Price,enrolled
+L10238,2026-02-07 12:00:00,Saudi Arabia,Website,Parent-led,Amina,79,24.0,2026-02-08 15:00:14,,,,,,Price,contacted
+L10239,2026-01-25 09:00:00,UAE,Partner,Student,Youssef,66,26.9,,,,,,,No response,lead_created
+L10240,2026-03-12 13:00:00,UK,Partner,Parent-led,Nadia,51,19.6,,,,,,,No response,lead_created
+L10241,2026-03-16 09:00:00,Morocco,Instagram,Early career,Amina,67,18.7,,,,,,,No response,lead_created
+L10242,2026-02-19 11:00:00,UK,Website,Student,Khaoula,87,16.3,2026-02-20 04:17:56,2026-02-23 00:29:32,2026-02-24 08:58:57,,,,Trust/credibility,consultation_completed
+L10243,2026-03-11 11:00:00,UK,Website,Student,Nadia,54,16.7,2026-03-12 03:45:41,2026-03-12 20:36:25,2026-03-15 09:41:21,2026-03-16 07:54:10,,,Need more information,follow_up_sent
+L10244,2026-03-14 13:00:00,UAE,Paid Search,Parent-led,Amina,82,20.8,2026-03-15 12:40:09,2026-03-15 20:40:37,2026-03-18 12:05:48,2026-03-18 20:26:50,,,Fit unclear,follow_up_sent
+L10245,2026-01-06 09:00:00,Saudi Arabia,Webinar,Student,Khaoula,98,19.6,2026-01-07 08:07:53,,,,,,Price,contacted
+L10246,2026-03-04 19:00:00,UAE,Paid Search,Working professional,Nadia,44,33.8,,,,,,,No response,lead_created
+L10247,2026-02-15 13:00:00,Qatar,Instagram,Student,Khaoula,33,8.2,,,,,,,Timing,lead_created
+L10248,2026-01-06 19:00:00,Morocco,Instagram,Student,Nadia,49,14.2,2026-01-07 11:49:18,,,,,,No response,contacted
+L10249,2026-03-09 13:00:00,Morocco,Instagram,Early career,Youssef,50,41.2,,,,,,,No response,lead_created
+L10250,2026-03-18 08:00:00,UK,Website,Student,Khaoula,71,18.8,,,,,,,No response,lead_created
+L10251,2026-03-20 17:00:00,UAE,Paid Search,Working professional,Youssef,22,9.0,,,,,,,No response,lead_created
+L10252,2026-03-26 09:00:00,Morocco,Webinar,Early career,Youssef,98,16.6,,,,,,,Timing,lead_created
+L10253,2026-03-15 18:00:00,Morocco,Website,Student,Youssef,98,21.5,2026-03-16 19:20:20,2026-03-17 05:12:34,2026-03-19 08:45:11,2026-03-19 14:37:46,,,Fit unclear,follow_up_sent
+L10254,2026-03-01 10:00:00,UAE,Referral,Student,Youssef,65,17.0,,,,,,,Timing,lead_created
+L10255,2026-01-13 15:00:00,Qatar,Webinar,Early career,Khaoula,38,10.1,,,,,,,No response,lead_created
+L10256,2026-03-14 11:00:00,Saudi Arabia,Webinar,Parent-led,Youssef,62,8.2,2026-03-14 20:37:11,2026-03-16 14:06:37,2026-03-18 15:33:38,2026-03-19 02:28:08,,,Need more information,follow_up_sent
+L10257,2026-01-23 19:00:00,UK,Webinar,Student,Youssef,77,5.5,,,,,,,No response,lead_created
+L10258,2026-02-10 11:00:00,Saudi Arabia,Instagram,Early career,Youssef,77,56.7,,,,,,,Timing,lead_created
+L10259,2026-03-13 10:00:00,Morocco,Website,Early career,Youssef,71,7.3,2026-03-13 18:54:19,2026-03-15 22:50:19,2026-03-16 14:28:05,2026-03-16 20:02:42,,,Price,follow_up_sent
+L10260,2026-02-16 15:00:00,Egypt,Website,Early career,Amina,56,23.2,,,,,,,Timing,lead_created
+L10261,2026-03-29 19:00:00,UAE,Website,Parent-led,Khaoula,25,16.4,2026-03-30 11:43:58,,,,,,Need more information,contacted
+L10262,2026-02-13 17:00:00,UAE,Partner,Student,Nadia,77,15.0,2026-02-14 11:54:44,,,,,,No response,contacted
+L10263,2026-03-07 16:00:00,Qatar,Webinar,Student,Youssef,84,9.0,,,,,,,No response,lead_created
+L10264,2026-01-18 19:00:00,Morocco,Paid Search,Parent-led,Nadia,45,26.0,,,,,,,No response,lead_created
+L10265,2026-02-10 19:00:00,Morocco,Website,Working professional,Khaoula,59,25.1,,,,,,,No response,lead_created
+L10266,2026-02-25 19:00:00,UK,Paid Search,Early career,Youssef,57,6.7,,,,,,,No response,lead_created
+L10267,2026-01-27 08:00:00,Morocco,Instagram,Working professional,Youssef,46,13.0,2026-01-27 21:07:06,,,,,,Fit unclear,contacted
+L10268,2026-02-14 11:00:00,UK,Website,Student,Youssef,44,9.9,,,,,,,No response,lead_created
+L10269,2026-03-12 17:00:00,Saudi Arabia,Instagram,Parent-led,Youssef,58,16.4,,,,,,,Timing,lead_created
+L10270,2026-01-27 12:00:00,Morocco,Referral,Working professional,Khaoula,46,9.5,,,,,,,No response,lead_created
+L10271,2026-01-12 10:00:00,UAE,Paid Search,Early career,Khaoula,76,23.9,2026-01-13 09:55:24,2026-01-16 09:37:29,2026-01-18 14:06:18,2026-01-19 09:55:46,,,Need more information,follow_up_sent
+L10272,2026-01-07 13:00:00,UAE,Instagram,Parent-led,Khaoula,38,23.3,2026-01-08 14:37:01,2026-01-10 18:13:58,2026-01-13 16:15:02,2026-01-14 08:28:14,,,Price,follow_up_sent
+L10273,2026-02-03 13:00:00,Egypt,Referral,Student,Nadia,84,5.3,,,,,,,No response,lead_created
+L10274,2026-04-03 09:00:00,Morocco,Website,Parent-led,Nadia,45,48.0,,,,,,,No response,lead_created
+L10275,2026-02-11 17:00:00,UAE,Paid Search,Parent-led,Amina,56,22.2,,,,,,,No response,lead_created
+L10276,2026-02-28 13:00:00,UAE,Partner,Early career,Khaoula,62,4.8,,,,,,,Timing,lead_created
+L10277,2026-01-20 18:00:00,UK,LinkedIn,Early career,Khaoula,72,25.4,,,,,,,No response,lead_created
+L10278,2026-03-28 13:00:00,UAE,Paid Search,Student,Nadia,44,12.0,,,,,,,No response,lead_created
+L10279,2026-01-27 19:00:00,Qatar,Webinar,Parent-led,Khaoula,38,14.1,,,,,,,Timing,lead_created
+L10280,2026-01-29 18:00:00,UAE,Instagram,Early career,Khaoula,51,8.7,,,,,,,No response,lead_created
+L10281,2026-03-28 09:00:00,Egypt,Referral,Early career,Youssef,68,21.1,2026-03-29 09:13:41,2026-03-30 02:19:46,2026-03-31 22:50:15,2026-04-01 18:53:09,,,Price,follow_up_sent
+L10282,2026-02-01 19:00:00,Morocco,Instagram,Student,Nadia,34,26.5,,,,,,,No response,lead_created
+L10283,2026-02-11 08:00:00,UAE,Website,Early career,Khaoula,48,14.1,2026-02-11 23:02:53,2026-02-12 03:51:52,2026-02-14 18:03:41,2026-02-15 13:01:34,,,Price,follow_up_sent
+L10284,2026-01-12 14:00:00,Egypt,Paid Search,Student,Amina,30,17.1,,,,,,,Timing,lead_created
+L10285,2026-02-03 18:00:00,Morocco,Referral,Parent-led,Amina,72,10.2,2026-02-04 04:38:38,,,,,,No response,contacted
+L10286,2026-02-22 15:00:00,Qatar,Partner,Student,Khaoula,62,10.0,,,,,,,No response,lead_created
+L10287,2026-02-16 08:00:00,Morocco,Partner,Student,Khaoula,69,2.1,,,,,,,No response,lead_created
+L10288,2026-01-18 08:00:00,UAE,Website,Student,Amina,98,11.5,2026-01-18 21:57:19,2026-01-21 18:47:48,2026-01-23 05:41:44,2026-01-23 06:46:09,2026-01-26 08:22:04,2026-01-27 05:33:33,None,payment_completed
+L10289,2026-03-06 19:00:00,UAE,Referral,Early career,Nadia,76,9.0,2026-03-07 06:11:25,2026-03-08 20:14:54,2026-03-12 10:46:05,2026-03-13 01:45:58,,,Trust/credibility,follow_up_sent
+L10290,2026-02-06 19:00:00,UAE,Referral,Parent-led,Nadia,76,20.2,2026-02-07 18:10:13,2026-02-09 17:02:58,2026-02-11 21:02:19,2026-02-12 13:15:42,2026-02-16 12:20:28,,Price,enrolled
+L10291,2026-03-02 18:00:00,UAE,Website,Student,Nadia,72,13.2,2026-03-03 07:57:45,2026-03-05 20:42:53,2026-03-09 15:54:10,2026-03-10 06:56:03,,,Trust/credibility,follow_up_sent
+L10292,2026-01-18 08:00:00,UAE,Website,Early career,Nadia,57,19.2,,,,,,,No response,lead_created
+L10293,2026-02-22 18:00:00,UAE,Instagram,Student,Nadia,49,25.0,,,,,,,No response,lead_created
+L10294,2026-01-07 08:00:00,Egypt,Instagram,Student,Nadia,72,10.7,,,,,,,No response,lead_created
+L10295,2026-02-04 19:00:00,UAE,Referral,Student,Nadia,93,44.9,2026-02-06 19:02:22,,,,,,Fit unclear,contacted
+L10296,2026-03-06 11:00:00,Morocco,LinkedIn,Student,Amina,20,13.0,,,,,,,No response,lead_created
+L10297,2026-02-13 08:00:00,UAE,Partner,Early career,Amina,63,22.1,,,,,,,No response,lead_created
+L10298,2026-03-27 19:00:00,UAE,LinkedIn,Student,Youssef,61,5.1,2026-03-28 03:11:38,2026-03-28 11:12:34,2026-03-29 11:55:30,2026-03-30 01:46:25,2026-03-31 06:57:01,2026-04-01 15:42:48,None,payment_completed
+L10299,2026-02-20 10:00:00,Qatar,Partner,Student,Khaoula,59,8.1,2026-02-20 21:05:16,,,,,,Need more information,contacted
+L10300,2026-03-24 18:00:00,Egypt,Webinar,Early career,Youssef,87,35.6,,,,,,,No response,lead_created
+L10301,2026-01-11 15:00:00,Morocco,Paid Search,Student,Nadia,48,37.0,,,,,,,No response,lead_created
+L10302,2026-01-24 14:00:00,UAE,Instagram,Working professional,Khaoula,64,4.1,2026-01-24 18:15:10,2026-01-25 03:36:10,2026-01-26 10:18:41,2026-01-27 08:36:08,,,Price,follow_up_sent
+L10303,2026-03-08 14:00:00,Egypt,Website,Student,Amina,54,17.2,,,,,,,No response,lead_created
+L10304,2026-03-13 10:00:00,UAE,Instagram,Working professional,Amina,44,19.3,,,,,,,No response,lead_created
+L10305,2026-03-24 10:00:00,Morocco,Instagram,Student,Youssef,70,6.9,,,,,,,No response,lead_created
+L10306,2026-02-28 09:00:00,Morocco,Paid Search,Working professional,Khaoula,36,7.5,2026-02-28 18:08:48,,,,,,Price,contacted
+L10307,2026-01-15 11:00:00,UK,Webinar,Student,Nadia,68,39.5,,,,,,,No response,lead_created
+L10308,2026-03-08 14:00:00,UK,Paid Search,Student,Amina,39,7.2,2026-03-08 23:16:25,2026-03-11 07:30:56,,,,,Price,consultation_booked
+L10309,2026-01-10 13:00:00,Saudi Arabia,Website,Student,Amina,48,15.2,,,,,,,No response,lead_created
+L10310,2026-02-08 10:00:00,Morocco,Instagram,Parent-led,Amina,64,22.7,,,,,,,No response,lead_created
+L10311,2026-02-19 11:00:00,UK,Instagram,Student,Khaoula,68,9.6,2026-02-19 23:35:48,,,,,,Need more information,contacted
+L10312,2026-03-03 11:00:00,UK,Referral,Student,Youssef,58,4.0,,,,,,,No response,lead_created
+L10313,2026-02-11 08:00:00,UK,Website,Parent-led,Khaoula,37,14.6,,,,,,,No response,lead_created
+L10314,2026-01-16 15:00:00,Saudi Arabia,Partner,Student,Khaoula,98,62.6,2026-01-19 07:47:14,2026-01-21 20:53:08,,,,,Price,consultation_booked
+L10315,2026-01-17 10:00:00,UAE,Instagram,Early career,Khaoula,45,22.5,2026-01-18 08:37:22,,,,,,Need more information,contacted
+L10316,2026-04-01 15:00:00,UAE,Webinar,Early career,Nadia,53,13.2,2026-04-02 07:19:45,,,,,,Timing,contacted
+L10317,2026-01-27 16:00:00,Morocco,LinkedIn,Student,Youssef,74,25.9,,,,,,,No response,lead_created
+L10318,2026-03-08 18:00:00,Morocco,Instagram,Working professional,Nadia,38,9.3,,,,,,,No response,lead_created
+L10319,2026-02-04 18:00:00,UK,Paid Search,Student,Khaoula,50,17.5,,,,,,,Timing,lead_created
+L10320,2026-01-05 08:00:00,UAE,Partner,Student,Khaoula,83,6.3,2026-01-05 18:06:57,,,,,,No response,contacted
+L10321,2026-03-24 15:00:00,Saudi Arabia,Webinar,Parent-led,Youssef,80,22.2,,,,,,,No response,lead_created
+L10322,2026-03-31 16:00:00,Morocco,Website,Parent-led,Youssef,53,13.2,2026-04-01 07:35:06,2026-04-02 18:25:39,,,,,No response,consultation_booked
+L10323,2026-02-21 14:00:00,Qatar,Referral,Student,Khaoula,98,12.7,2026-02-22 06:09:20,2026-02-24 16:26:50,2026-02-25 22:14:45,2026-02-26 18:14:15,2026-03-01 01:10:59,2026-03-01 06:50:25,None,payment_completed
+L10324,2026-02-12 13:00:00,UAE,Webinar,Student,Youssef,68,26.6,2026-02-13 15:45:42,2026-02-15 19:55:27,2026-02-17 10:52:23,2026-02-18 00:47:05,,,Price,follow_up_sent
+L10325,2026-03-21 17:00:00,Morocco,Partner,Working professional,Amina,56,34.1,,,,,,,No response,lead_created
+L10326,2026-01-26 11:00:00,UAE,Instagram,Early career,Youssef,55,10.5,2026-01-27 00:39:32,2026-01-29 16:51:35,2026-01-30 22:47:53,2026-01-31 05:17:01,,,Fit unclear,follow_up_sent
+L10327,2026-01-15 19:00:00,UAE,Referral,Early career,Youssef,68,20.1,2026-01-16 19:01:43,2026-01-19 09:11:29,2026-01-22 07:14:32,,,,Price,consultation_completed
+L10328,2026-01-12 09:00:00,Egypt,Referral,Early career,Amina,82,6.5,,,,,,,No response,lead_created
+L10329,2026-02-25 14:00:00,UAE,Referral,Parent-led,Khaoula,75,6.2,2026-02-25 21:45:54,2026-02-27 23:34:37,2026-03-02 00:17:01,2026-03-02 22:35:15,,,Price,follow_up_sent
+L10330,2026-01-14 08:00:00,UK,Instagram,Early career,Nadia,43,11.1,,,,,,,No response,lead_created
+L10331,2026-01-14 10:00:00,Morocco,Partner,Parent-led,Khaoula,65,4.9,2026-01-14 15:10:49,,,,,,No response,contacted
+L10332,2026-01-30 12:00:00,UAE,Webinar,Early career,Nadia,59,25.7,,,,,,,No response,lead_created
+L10333,2026-03-31 19:00:00,Qatar,Webinar,Student,Youssef,61,6.3,,,,,,,No response,lead_created
+L10334,2026-01-20 19:00:00,UAE,Instagram,Early career,Amina,53,21.1,,,,,,,No response,lead_created
+L10335,2026-03-04 18:00:00,UK,Instagram,Parent-led,Amina,69,24.4,2026-03-05 18:27:39,2026-03-06 14:51:59,2026-03-07 13:53:03,,,,Price,consultation_completed
+L10336,2026-03-01 08:00:00,UAE,Webinar,Early career,Khaoula,72,22.7,,,,,,,No response,lead_created
+L10337,2026-03-25 17:00:00,Saudi Arabia,Partner,Early career,Nadia,86,14.3,2026-03-26 09:41:29,2026-03-28 16:45:03,2026-04-01 00:37:26,2026-04-01 06:19:34,2026-04-02 16:15:45,2026-04-05 03:53:48,None,payment_completed
+L10338,2026-03-22 18:00:00,UAE,Instagram,Student,Amina,83,16.7,,,,,,,No response,lead_created
+L10339,2026-02-16 14:00:00,Morocco,Webinar,Parent-led,Youssef,64,10.0,2026-02-17 03:07:43,2026-02-18 08:01:45,2026-02-21 00:15:41,2026-02-21 02:42:47,2026-02-21 12:54:19,2026-02-23 19:35:06,None,payment_completed
+L10340,2026-01-09 19:00:00,Egypt,Website,Early career,Khaoula,50,3.6,,,,,,,No response,lead_created
+L10341,2026-02-20 12:00:00,Morocco,LinkedIn,Student,Khaoula,54,24.1,,,,,,,No response,lead_created
+L10342,2026-01-13 17:00:00,Saudi Arabia,Instagram,Student,Khaoula,63,15.4,,,,,,,No response,lead_created
+L10343,2026-01-25 19:00:00,Qatar,Instagram,Early career,Khaoula,69,33.5,2026-01-27 05:41:49,2026-01-27 13:32:44,2026-01-28 19:39:01,2026-01-29 16:09:22,,,Trust/credibility,follow_up_sent
+L10344,2026-03-21 17:00:00,UAE,Website,Student,Youssef,88,36.2,,,,,,,No response,lead_created
+L10345,2026-03-19 12:00:00,UK,Referral,Student,Nadia,55,6.3,,,,,,,Timing,lead_created
+L10346,2026-02-08 15:00:00,Egypt,Website,Early career,Amina,74,10.6,,,,,,,Timing,lead_created
+L10347,2026-03-07 14:00:00,UAE,LinkedIn,Student,Nadia,83,22.3,,,,,,,No response,lead_created
+L10348,2026-03-04 13:00:00,Morocco,Instagram,Student,Nadia,97,38.8,,,,,,,No response,lead_created
+L10349,2026-02-17 13:00:00,UAE,Webinar,Early career,Amina,70,14.3,2026-02-18 04:26:50,2026-02-19 02:40:17,2026-02-22 20:42:39,2026-02-23 13:27:06,,,Need more information,follow_up_sent
+L10350,2026-03-02 18:00:00,Qatar,Referral,Working professional,Amina,68,4.2,2026-03-02 22:19:35,2026-03-03 13:02:31,2026-03-04 03:45:55,2026-03-04 20:24:40,,,Price,follow_up_sent
+L10351,2026-02-12 18:00:00,UAE,Webinar,Early career,Nadia,43,26.7,2026-02-13 22:25:13,,,,,,Need more information,contacted
+L10352,2026-04-04 14:00:00,Morocco,LinkedIn,Early career,Amina,51,11.7,2026-04-05 03:18:56,2026-04-07 20:32:11,,,,,Fit unclear,consultation_booked
+L10353,2026-01-26 15:00:00,Qatar,Webinar,Working professional,Youssef,45,17.7,,,,,,,No response,lead_created
+L10354,2026-02-23 16:00:00,Qatar,Instagram,Parent-led,Youssef,36,54.5,,,,,,,No response,lead_created
+L10355,2026-03-04 10:00:00,UAE,Instagram,Parent-led,Khaoula,38,14.4,,,,,,,Timing,lead_created
+L10356,2026-01-06 16:00:00,UK,Website,Early career,Amina,35,17.0,,,,,,,No response,lead_created
+L10357,2026-03-19 09:00:00,UAE,Paid Search,Early career,Amina,52,21.5,2026-03-20 08:04:49,,,,,,Price,contacted
+L10358,2026-01-17 14:00:00,UK,Webinar,Student,Amina,77,3.6,2026-01-17 20:27:53,2026-01-19 01:12:36,2026-01-20 01:17:53,2026-01-20 17:31:05,,,Price,follow_up_sent
+L10359,2026-02-23 18:00:00,Morocco,Webinar,Student,Nadia,83,16.0,2026-02-24 10:50:48,,,,,,Need more information,contacted
+L10360,2026-02-18 17:00:00,UAE,Partner,Student,Amina,67,5.2,,,,,,,No response,lead_created
+L10361,2026-03-05 18:00:00,Qatar,Referral,Student,Nadia,93,1.9,,,,,,,No response,lead_created
+L10362,2026-02-14 19:00:00,UK,LinkedIn,Early career,Youssef,80,19.4,2026-02-15 16:53:49,2026-02-18 05:43:19,2026-02-19 03:16:48,2026-02-19 16:05:45,,,Need more information,follow_up_sent
+L10363,2026-03-20 13:00:00,Saudi Arabia,Webinar,Early career,Youssef,43,17.7,,,,,,,Timing,lead_created
+L10364,2026-01-10 19:00:00,Egypt,Instagram,Student,Youssef,54,10.6,2026-01-11 09:18:40,,,,,,No response,contacted
+L10365,2026-01-20 17:00:00,UAE,Partner,Parent-led,Nadia,42,21.5,,,,,,,No response,lead_created
+L10366,2026-02-22 16:00:00,UAE,Instagram,Early career,Amina,40,9.9,2026-02-23 05:29:59,,,,,,Timing,contacted
+L10367,2026-03-31 10:00:00,UAE,Referral,Early career,Youssef,76,9.7,2026-03-31 22:38:50,2026-04-02 08:31:57,,,,,Fit unclear,consultation_booked
+L10368,2026-01-16 11:00:00,Morocco,Instagram,Student,Youssef,56,37.5,,,,,,,No response,lead_created
+L10369,2026-01-17 17:00:00,Morocco,Website,Parent-led,Amina,80,11.3,2026-01-18 04:56:15,2026-01-21 03:26:27,2026-01-24 10:56:24,2026-01-24 13:32:50,,,Need more information,follow_up_sent
+L10370,2026-03-05 19:00:00,Morocco,Referral,Student,Nadia,98,10.5,,,,,,,Timing,lead_created
+L10371,2026-02-17 10:00:00,Morocco,Webinar,Student,Youssef,77,10.4,2026-02-17 22:09:35,2026-02-20 20:27:16,2026-02-21 23:53:46,2026-02-22 03:28:42,,,Need more information,follow_up_sent
+L10372,2026-03-10 17:00:00,UAE,Instagram,Early career,Amina,52,23.7,2026-03-11 20:16:41,2026-03-12 18:19:10,2026-03-13 19:16:25,2026-03-14 00:51:30,,,Price,follow_up_sent
+L10373,2026-03-31 09:00:00,UAE,Webinar,Early career,Amina,65,11.9,,,,,,,Timing,lead_created
+L10374,2026-02-13 13:00:00,Morocco,Referral,Early career,Youssef,73,2.0,,,,,,,No response,lead_created
+L10375,2026-02-14 13:00:00,UAE,Partner,Working professional,Nadia,70,25.9,,,,,,,No response,lead_created
+L10376,2026-03-14 10:00:00,Morocco,Paid Search,Student,Khaoula,45,10.8,,,,,,,No response,lead_created
+L10377,2026-01-12 14:00:00,Egypt,Instagram,Parent-led,Youssef,62,14.2,2026-01-13 08:11:41,2026-01-13 22:04:21,2026-01-17 03:37:49,2026-01-18 03:08:46,,,Price,follow_up_sent
+L10378,2026-01-13 10:00:00,UAE,Instagram,Early career,Amina,52,18.5,2026-01-14 07:48:38,2026-01-16 16:23:01,2026-01-19 15:53:19,2026-01-20 12:44:10,,,Price,follow_up_sent
+L10379,2026-01-18 14:00:00,Saudi Arabia,Website,Parent-led,Nadia,73,14.4,,,,,,,Timing,lead_created
+L10380,2026-01-28 15:00:00,Saudi Arabia,Website,Parent-led,Khaoula,78,15.6,,,,,,,No response,lead_created
+L10381,2026-01-27 08:00:00,UAE,Referral,Parent-led,Amina,98,8.5,2026-01-27 20:08:56,2026-01-28 06:37:02,2026-01-31 04:04:22,2026-01-31 19:47:59,2026-02-01 12:52:17,,Price,enrolled
+L10382,2026-02-07 18:00:00,Morocco,Website,Parent-led,Youssef,54,17.7,,,,,,,Timing,lead_created
+L10383,2026-02-07 19:00:00,Egypt,Partner,Parent-led,Amina,41,16.0,,,,,,,Timing,lead_created
+L10384,2026-03-16 09:00:00,Morocco,Partner,Student,Nadia,42,12.2,,,,,,,No response,lead_created
+L10385,2026-01-31 09:00:00,Saudi Arabia,Webinar,Early career,Amina,63,10.0,2026-01-31 22:45:26,2026-02-02 06:25:56,2026-02-05 21:10:31,2026-02-06 09:13:54,,,Need more information,follow_up_sent
+L10386,2026-01-08 12:00:00,UK,Partner,Parent-led,Khaoula,40,2.6,,,,,,,No response,lead_created
+L10387,2026-03-03 10:00:00,Morocco,Webinar,Parent-led,Youssef,38,13.4,2026-03-03 23:30:52,2026-03-05 01:38:48,,,,,No response,consultation_booked
+L10388,2026-03-10 17:00:00,Egypt,Instagram,Working professional,Nadia,45,2.9,2026-03-10 22:44:46,,,,,,Need more information,contacted
+L10389,2026-01-07 10:00:00,Saudi Arabia,Instagram,Early career,Youssef,40,7.4,2026-01-07 19:56:26,,,,,,Need more information,contacted
+L10390,2026-01-24 16:00:00,Morocco,Website,Student,Youssef,74,20.7,2026-01-25 15:49:29,,,,,,Need more information,contacted
+L10391,2026-01-24 14:00:00,Saudi Arabia,Webinar,Parent-led,Amina,96,8.8,2026-01-24 22:57:12,,,,,,Need more information,contacted
+L10392,2026-04-04 16:00:00,Morocco,Partner,Student,Khaoula,65,10.2,,,,,,,No response,lead_created
+L10393,2026-01-30 16:00:00,Saudi Arabia,Website,Early career,Youssef,65,32.9,,,,,,,Timing,lead_created
+L10394,2026-02-12 11:00:00,UAE,Instagram,Student,Amina,33,12.4,,,,,,,Timing,lead_created
+L10395,2026-03-24 17:00:00,Egypt,Instagram,Student,Youssef,62,25.6,2026-03-25 21:45:16,,,,,,Need more information,contacted
+L10396,2026-03-08 11:00:00,Morocco,Partner,Early career,Amina,54,7.8,,,,,,,No response,lead_created
+L10397,2026-03-08 15:00:00,UAE,Webinar,Student,Youssef,53,3.7,,,,,,,No response,lead_created
+L10398,2026-02-28 08:00:00,Morocco,Instagram,Student,Youssef,29,30.8,,,,,,,No response,lead_created
+L10399,2026-03-17 13:00:00,UK,Paid Search,Student,Khaoula,82,6.8,,,,,,,No response,lead_created
+L10400,2026-02-13 11:00:00,UK,Webinar,Working professional,Khaoula,37,17.9,,,,,,,Timing,lead_created
+L10401,2026-03-16 19:00:00,Morocco,Instagram,Parent-led,Youssef,33,7.9,,,,,,,No response,lead_created
+L10402,2026-03-05 14:00:00,Morocco,Webinar,Early career,Khaoula,68,11.7,2026-03-06 03:57:06,2026-03-07 18:58:21,2026-03-10 22:10:02,2026-03-11 13:55:33,2026-03-14 20:15:50,,Price,enrolled
+L10403,2026-03-09 09:00:00,Morocco,Instagram,Early career,Amina,60,14.3,2026-03-10 02:13:16,,,,,,No response,contacted
+L10404,2026-02-15 08:00:00,Egypt,Instagram,Working professional,Nadia,55,20.3,2026-02-16 07:54:01,2026-02-16 14:58:15,2026-02-19 04:40:58,2026-02-19 09:37:20,,,Fit unclear,follow_up_sent
+L10405,2026-01-29 19:00:00,UAE,Website,Student,Khaoula,64,9.1,,,,,,,No response,lead_created
+L10406,2026-03-27 15:00:00,UK,Partner,Parent-led,Amina,48,5.9,,,,,,,No response,lead_created
+L10407,2026-01-13 08:00:00,UK,Instagram,Student,Amina,71,19.2,,,,,,,Timing,lead_created
+L10408,2026-03-14 18:00:00,UAE,Referral,Early career,Khaoula,77,0.3,2026-03-14 20:28:23,,,,,,Fit unclear,contacted
+L10409,2026-03-01 12:00:00,Morocco,Webinar,Student,Nadia,48,7.8,2026-03-01 20:00:59,,,,,,Price,contacted
+L10410,2026-03-16 11:00:00,Saudi Arabia,Instagram,Student,Khaoula,84,15.5,,,,,,,No response,lead_created
+L10411,2026-02-05 17:00:00,UK,Webinar,Working professional,Amina,57,3.9,,,,,,,Timing,lead_created
+L10412,2026-03-28 16:00:00,Egypt,Instagram,Student,Amina,74,14.8,,,,,,,No response,lead_created
+L10413,2026-04-04 19:00:00,Egypt,Partner,Working professional,Amina,38,19.5,,,,,,,No response,lead_created
+L10414,2026-01-27 18:00:00,UAE,Instagram,Parent-led,Youssef,34,3.6,2026-01-27 21:40:41,,,,,,No response,contacted
+L10415,2026-01-20 14:00:00,UAE,Referral,Parent-led,Amina,62,11.4,,,,,,,No response,lead_created
+L10416,2026-01-16 11:00:00,Morocco,Website,Parent-led,Nadia,46,3.1,2026-01-16 15:43:33,2026-01-17 02:40:46,2026-01-20 12:01:33,2026-01-21 09:34:47,,,Price,follow_up_sent
+L10417,2026-03-23 19:00:00,Morocco,Partner,Working professional,Amina,77,7.6,2026-03-24 03:32:54,2026-03-26 02:53:29,2026-03-27 10:42:04,2026-03-28 04:04:15,,,Price,follow_up_sent
+L10418,2026-03-18 09:00:00,Saudi Arabia,Instagram,Student,Youssef,33,10.4,,,,,,,No response,lead_created
+L10419,2026-04-04 18:00:00,UAE,Referral,Working professional,Nadia,72,11.3,,,,,,,Timing,lead_created
+L10420,2026-01-05 14:00:00,Saudi Arabia,Website,Student,Amina,47,16.0,2026-01-06 09:07:33,,,,,,Need more information,contacted
+L10421,2026-03-03 18:00:00,Egypt,Paid Search,Student,Nadia,65,11.2,2026-03-04 06:12:39,,,,,,Trust/credibility,contacted
+L10422,2026-01-06 17:00:00,Egypt,Instagram,Working professional,Khaoula,54,24.8,,,,,,,Timing,lead_created
+L10423,2026-02-05 16:00:00,Egypt,Webinar,Student,Youssef,62,1.4,,,,,,,No response,lead_created
+L10424,2026-01-07 10:00:00,Egypt,Instagram,Early career,Nadia,91,11.5,,,,,,,No response,lead_created
+L10425,2026-02-21 17:00:00,Egypt,Partner,Parent-led,Youssef,62,6.4,2026-02-21 23:55:26,,,,,,Timing,contacted
+L10426,2026-03-27 19:00:00,UAE,Webinar,Student,Khaoula,88,10.6,2026-03-28 08:11:58,,,,,,Timing,contacted
+L10427,2026-02-21 13:00:00,Egypt,Instagram,Parent-led,Khaoula,32,13.0,,,,,,,No response,lead_created
+L10428,2026-03-16 12:00:00,UAE,Website,Early career,Khaoula,58,31.4,,,,,,,No response,lead_created
+L10429,2026-01-17 17:00:00,Morocco,Webinar,Parent-led,Youssef,66,24.2,2026-01-18 20:24:14,,,,,,No response,contacted
+L10430,2026-03-17 17:00:00,Morocco,Instagram,Student,Youssef,61,4.1,2026-03-17 21:16:55,2026-03-19 12:22:48,2026-03-22 10:10:25,2026-03-22 11:29:05,,,Price,follow_up_sent
+L10431,2026-02-08 18:00:00,Egypt,Instagram,Parent-led,Amina,47,18.2,2026-02-09 13:15:24,2026-02-10 00:30:27,2026-02-12 06:25:43,,,,Fit unclear,consultation_completed
+L10432,2026-01-11 11:00:00,Saudi Arabia,LinkedIn,Parent-led,Amina,48,8.4,2026-01-11 22:19:13,,,,,,Timing,contacted
+L10433,2026-01-29 19:00:00,Morocco,Partner,Student,Khaoula,19,15.0,,,,,,,No response,lead_created
+L10434,2026-02-13 08:00:00,Morocco,Webinar,Working professional,Nadia,54,6.5,2026-02-13 15:52:35,2026-02-14 21:43:45,2026-02-17 23:59:07,2026-02-18 21:50:30,2026-02-19 06:56:24,2026-02-22 06:43:55,None,payment_completed
+L10435,2026-01-13 18:00:00,Egypt,Website,Working professional,Youssef,40,5.2,2026-01-14 02:37:28,2026-01-16 07:47:02,,,,,No response,consultation_booked
+L10436,2026-02-19 12:00:00,UK,Referral,Student,Amina,73,5.4,,,,,,,No response,lead_created
+L10437,2026-02-27 17:00:00,UAE,Instagram,Working professional,Khaoula,65,23.6,,,,,,,No response,lead_created
+L10438,2026-01-05 15:00:00,UAE,Paid Search,Working professional,Amina,85,8.5,2026-01-06 00:20:22,2026-01-08 18:58:40,2026-01-10 06:43:24,2026-01-10 22:39:24,2026-01-14 00:43:47,2026-01-16 17:23:38,None,payment_completed
+L10439,2026-03-14 18:00:00,Morocco,Instagram,Student,Nadia,68,21.6,,,,,,,No response,lead_created
+L10440,2026-03-14 14:00:00,UAE,LinkedIn,Parent-led,Nadia,77,19.9,2026-03-15 11:42:01,,,,,,Timing,contacted
+L10441,2026-01-10 08:00:00,Saudi Arabia,Paid Search,Working professional,Nadia,59,2.7,2026-01-10 13:27:16,2026-01-11 02:22:04,,,,,No response,consultation_booked
+L10442,2026-01-10 14:00:00,UAE,Website,Parent-led,Nadia,69,12.5,2026-01-11 05:21:09,2026-01-12 07:35:04,,,,,No response,consultation_booked
+L10443,2026-04-03 11:00:00,Saudi Arabia,Instagram,Student,Nadia,69,21.1,,,,,,,No response,lead_created
+L10444,2026-01-16 10:00:00,Egypt,Referral,Early career,Nadia,70,26.2,,,,,,,No response,lead_created
+L10445,2026-04-01 19:00:00,UK,Instagram,Early career,Youssef,51,15.5,2026-04-02 11:54:38,2026-04-04 14:59:00,2026-04-07 13:31:39,2026-04-07 14:51:05,,,Fit unclear,follow_up_sent
+L10446,2026-02-16 10:00:00,UAE,Partner,Student,Khaoula,74,4.1,2026-02-16 14:33:25,2026-02-18 08:37:56,2026-02-22 06:53:39,2026-02-22 11:01:10,,,Need more information,follow_up_sent
+L10447,2026-01-06 11:00:00,UAE,Webinar,Early career,Amina,97,3.9,2026-01-06 18:19:46,2026-01-08 17:26:40,2026-01-10 07:29:28,2026-01-10 11:53:36,2026-01-14 01:00:19,,No response,enrolled
+L10448,2026-02-14 17:00:00,Morocco,Partner,Student,Youssef,82,26.7,2026-02-15 22:13:08,,,,,,Need more information,contacted
+L10449,2026-02-15 08:00:00,Saudi Arabia,Instagram,Student,Khaoula,85,15.7,2026-02-15 23:52:25,2026-02-16 21:27:01,,,,,Need more information,consultation_booked
+L10450,2026-02-14 08:00:00,Morocco,Partner,Student,Khaoula,48,5.8,,,,,,,No response,lead_created
+L10451,2026-01-09 10:00:00,UAE,Paid Search,Early career,Nadia,58,20.8,2026-01-10 09:19:28,,,,,,No response,contacted
+L10452,2026-03-27 11:00:00,Morocco,Website,Early career,Amina,67,11.0,,,,,,,Timing,lead_created
+L10453,2026-01-12 10:00:00,UAE,Instagram,Working professional,Khaoula,60,21.3,,,,,,,No response,lead_created
+L10454,2026-01-22 10:00:00,UK,Instagram,Student,Khaoula,37,37.6,,,,,,,No response,lead_created
+L10455,2026-01-05 16:00:00,Saudi Arabia,Referral,Student,Youssef,48,26.8,,,,,,,No response,lead_created
+L10456,2026-01-26 11:00:00,Morocco,Referral,Parent-led,Youssef,37,44.9,,,,,,,Timing,lead_created
+L10457,2026-03-06 14:00:00,Saudi Arabia,Website,Parent-led,Youssef,51,5.6,,,,,,,No response,lead_created
+L10458,2026-02-05 11:00:00,Morocco,Webinar,Student,Nadia,98,12.3,,,,,,,No response,lead_created
+L10459,2026-03-18 18:00:00,Morocco,Partner,Parent-led,Amina,67,18.4,2026-03-19 16:20:10,,,,,,Trust/credibility,contacted
+L10460,2026-02-23 12:00:00,Morocco,Instagram,Student,Amina,40,7.6,2026-02-23 21:05:07,,,,,,Need more information,contacted
+L10461,2026-01-06 11:00:00,Morocco,Instagram,Working professional,Khaoula,57,33.7,2026-01-07 23:08:43,,,,,,Timing,contacted
+L10462,2026-03-28 13:00:00,Egypt,Paid Search,Student,Youssef,53,40.5,2026-03-30 06:29:12,,,,,,No response,contacted
+L10463,2026-02-24 17:00:00,Qatar,LinkedIn,Early career,Nadia,67,32.5,,,,,,,No response,lead_created
+L10464,2026-03-05 11:00:00,UK,Referral,Early career,Youssef,67,13.8,,,,,,,Timing,lead_created
+L10465,2026-02-20 12:00:00,UAE,Partner,Early career,Amina,46,8.3,2026-02-20 21:33:19,,,,,,Need more information,contacted
+L10466,2026-02-11 11:00:00,Morocco,Webinar,Student,Amina,63,9.3,,,,,,,No response,lead_created
+L10467,2026-03-23 08:00:00,Morocco,Referral,Student,Amina,89,2.1,2026-03-23 13:12:36,2026-03-24 10:02:31,2026-03-27 12:30:38,2026-03-28 09:24:29,,,Need more information,follow_up_sent
+L10468,2026-01-20 13:00:00,UAE,Website,Student,Nadia,68,9.5,2026-01-21 00:07:22,,,,,,No response,contacted
+L10469,2026-03-10 11:00:00,Morocco,Instagram,Early career,Khaoula,76,15.1,2026-03-11 03:58:41,2026-03-12 07:59:48,2026-03-13 07:52:20,2026-03-13 18:05:56,,,Fit unclear,follow_up_sent
+L10470,2026-02-06 11:00:00,UAE,Instagram,Early career,Khaoula,39,31.9,,,,,,,Timing,lead_created
+L10471,2026-01-10 11:00:00,UAE,LinkedIn,Early career,Khaoula,81,5.5,2026-01-10 17:11:16,2026-01-12 20:39:02,,,,,Need more information,consultation_booked
+L10472,2026-02-05 13:00:00,Qatar,Partner,Early career,Amina,68,12.1,2026-02-06 02:14:49,2026-02-08 10:27:02,2026-02-12 09:46:06,2026-02-13 01:08:35,,,Price,follow_up_sent
+L10473,2026-01-21 16:00:00,Saudi Arabia,Referral,Parent-led,Amina,75,9.1,,,,,,,Timing,lead_created
+L10474,2026-01-23 18:00:00,Saudi Arabia,Website,Working professional,Nadia,76,5.0,2026-01-23 23:29:52,2026-01-25 14:17:55,2026-01-27 05:40:14,2026-01-27 11:18:42,,,Price,follow_up_sent
+L10475,2026-02-13 16:00:00,UAE,Referral,Early career,Youssef,73,8.3,2026-02-14 01:35:03,,,,,,Trust/credibility,contacted
+L10476,2026-03-01 16:00:00,UAE,Paid Search,Early career,Khaoula,59,14.4,,,,,,,No response,lead_created
+L10477,2026-02-26 16:00:00,UAE,Website,Early career,Youssef,71,9.5,2026-02-27 02:14:06,2026-02-27 16:10:15,2026-03-03 05:50:23,2026-03-04 00:49:50,2026-03-04 12:22:20,,Timing,enrolled
+L10478,2026-01-11 13:00:00,UAE,Website,Early career,Youssef,71,26.6,2026-01-12 17:43:50,2026-01-14 17:32:48,,,,,Need more information,consultation_booked
+L10479,2026-02-05 12:00:00,UAE,Referral,Early career,Youssef,88,16.1,2026-02-06 04:28:47,,,,,,Price,contacted
+L10480,2026-03-21 08:00:00,Egypt,Referral,Student,Youssef,98,11.8,,,,,,,No response,lead_created
+L10481,2026-03-28 14:00:00,UK,Webinar,Early career,Nadia,77,7.5,2026-03-29 01:26:31,2026-03-30 10:42:19,2026-04-02 04:31:59,2026-04-02 16:50:57,2026-04-03 06:29:11,2026-04-04 18:08:34,None,payment_completed
+L10482,2026-02-19 09:00:00,UAE,Instagram,Student,Amina,53,8.0,,,,,,,No response,lead_created
+L10483,2026-01-10 10:00:00,UAE,Partner,Early career,Khaoula,98,10.0,2026-01-10 22:29:57,2026-01-11 12:00:57,,,,,Price,consultation_booked
+L10484,2026-01-10 14:00:00,Egypt,Instagram,Working professional,Khaoula,51,27.4,2026-01-11 18:14:02,2026-01-12 17:38:07,2026-01-13 12:44:12,2026-01-13 22:01:18,,,Price,follow_up_sent
+L10485,2026-01-15 15:00:00,Saudi Arabia,Instagram,Parent-led,Khaoula,60,23.8,2026-01-16 16:10:16,,,,,,Timing,contacted
+L10486,2026-03-25 09:00:00,Morocco,Referral,Parent-led,Khaoula,60,6.9,,,,,,,No response,lead_created
+L10487,2026-01-23 14:00:00,Morocco,Webinar,Student,Nadia,37,34.9,2026-01-25 04:38:21,,,,,,Timing,contacted
+L10488,2026-03-25 11:00:00,UAE,LinkedIn,Student,Khaoula,56,7.1,2026-03-25 20:21:30,,,,,,Price,contacted
+L10489,2026-03-18 17:00:00,Saudi Arabia,Instagram,Student,Nadia,61,7.1,,,,,,,No response,lead_created
+L10490,2026-02-18 19:00:00,Qatar,Partner,Early career,Youssef,76,8.5,,,,,,,No response,lead_created
+L10491,2026-03-13 17:00:00,Morocco,Referral,Student,Amina,78,9.4,,,,,,,No response,lead_created
+L10492,2026-01-10 16:00:00,UK,Paid Search,Student,Nadia,71,22.0,,,,,,,No response,lead_created
+L10493,2026-03-25 19:00:00,UAE,Webinar,Working professional,Nadia,80,20.1,2026-03-26 15:34:54,,,,,,Trust/credibility,contacted
+L10494,2026-03-13 16:00:00,Saudi Arabia,Referral,Student,Nadia,94,8.0,2026-03-14 00:07:30,,,,,,No response,contacted
+L10495,2026-01-16 18:00:00,Egypt,Partner,Student,Khaoula,70,2.0,,,,,,,No response,lead_created
+L10496,2026-01-10 14:00:00,UAE,Paid Search,Early career,Nadia,56,15.6,2026-01-11 08:04:11,,,,,,Need more information,contacted
+L10497,2026-02-19 09:00:00,Morocco,Referral,Parent-led,Amina,69,11.0,2026-02-19 21:59:27,2026-02-21 15:58:02,2026-02-22 12:23:44,2026-02-22 18:38:44,,,Fit unclear,follow_up_sent
+L10498,2026-02-23 11:00:00,Saudi Arabia,Referral,Early career,Amina,61,8.8,,,,,,,No response,lead_created
+L10499,2026-02-02 16:00:00,Morocco,Instagram,Student,Khaoula,83,14.1,,,,,,,No response,lead_created
+L10500,2026-03-30 10:00:00,Egypt,Webinar,Early career,Khaoula,49,4.8,,,,,,,No response,lead_created
+L10501,2026-02-15 19:00:00,Morocco,LinkedIn,Student,Youssef,67,10.4,2026-02-16 09:13:26,2026-02-17 12:35:40,2026-02-18 13:53:14,2026-02-19 00:10:46,,,Price,follow_up_sent
+L10502,2026-04-02 19:00:00,Morocco,Paid Search,Parent-led,Amina,56,26.6,,,,,,,No response,lead_created
+L10503,2026-03-13 16:00:00,Egypt,Instagram,Working professional,Amina,18,12.5,2026-03-14 07:24:25,,,,,,Fit unclear,contacted
+L10504,2026-03-07 15:00:00,UAE,Referral,Student,Amina,90,6.8,2026-03-07 23:00:29,,,,,,Trust/credibility,contacted
+L10505,2026-03-29 10:00:00,UK,Website,Early career,Khaoula,56,5.3,2026-03-29 19:16:08,2026-03-30 08:16:15,2026-04-01 20:35:30,2026-04-02 16:59:45,2026-04-06 14:32:11,2026-04-07 09:51:06,None,payment_completed
+L10506,2026-02-12 11:00:00,UAE,Website,Parent-led,Youssef,62,21.2,2026-02-13 08:33:38,,,,,,No response,contacted
+L10507,2026-02-04 15:00:00,Morocco,Instagram,Early career,Youssef,52,4.7,,,,,,,No response,lead_created
+L10508,2026-01-20 18:00:00,Morocco,Website,Student,Khaoula,40,14.4,,,,,,,No response,lead_created
+L10509,2026-03-24 17:00:00,Morocco,LinkedIn,Student,Amina,71,15.7,,,,,,,No response,lead_created
+L10510,2026-03-30 12:00:00,UAE,Referral,Early career,Nadia,77,6.3,2026-03-30 19:27:13,,,,,,Timing,contacted
+L10511,2026-03-03 14:00:00,UAE,Instagram,Student,Nadia,76,4.0,2026-03-03 19:19:23,,,,,,Timing,contacted
+L10512,2026-01-31 09:00:00,Morocco,Paid Search,Parent-led,Youssef,60,18.1,2026-02-01 06:38:57,2026-02-02 22:17:44,2026-02-06 17:16:51,2026-02-07 02:55:27,,,Price,follow_up_sent
+L10513,2026-02-20 17:00:00,Egypt,Referral,Early career,Amina,48,9.5,2026-02-21 03:15:12,,,,,,No response,contacted
+L10514,2026-02-23 11:00:00,Egypt,Referral,Student,Youssef,96,20.8,,,,,,,Timing,lead_created
+L10515,2026-02-02 10:00:00,Saudi Arabia,Referral,Parent-led,Amina,85,8.1,2026-02-02 21:20:11,,,,,,No response,contacted
+L10516,2026-02-11 16:00:00,Egypt,Partner,Student,Youssef,82,13.7,2026-02-12 07:33:17,,,,,,Fit unclear,contacted
+L10517,2026-02-12 12:00:00,UK,Referral,Early career,Youssef,83,6.5,2026-02-12 19:01:55,,,,,,No response,contacted
+L10518,2026-03-17 11:00:00,Morocco,Referral,Early career,Amina,64,16.2,2026-03-18 06:50:37,2026-03-19 03:24:45,,,,,Timing,consultation_booked
+L10519,2026-03-23 10:00:00,UAE,Website,Student,Khaoula,73,6.9,2026-03-23 19:43:34,,,,,,Trust/credibility,contacted
